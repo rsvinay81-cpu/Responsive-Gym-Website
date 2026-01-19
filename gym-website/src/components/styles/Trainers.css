@@ -1,0 +1,76 @@
+.trainers {
+  padding: 130px 8%;
+  text-align: center;
+}
+
+.trainers .section-title {
+  font-size: 2rem;
+  margin-bottom: 50px;
+  color: #ff6b00;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.trainers-grid {
+  display: flex;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 20px;
+  gap: 40px;
+}
+
+
+.trainer-card {
+  width: 280px;
+  background-color: rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.trainer-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #ff6b00;
+}
+
+
+.trainer-card img {
+  width: 100%;
+  border-radius: 12px;
+  height: 230px;
+  object-fit: cover;
+}
+
+
+.trainer-card h3 {
+  font-size: 20px;
+  margin-top: 15px;
+  color: #ff6b00;
+}
+
+.trainer-card p {
+  font-size: 14px;
+  margin-top: 6px;
+  color: #cccccc;
+}
+
+
+@media (max-width: 768px) {
+  .trainers {
+    padding: 80px 6%;
+  }
+
+  .trainer-card img {
+    height: 220px;
+  }
+}
+
+@media (max-width: 480px) {
+  .trainers .section-title {
+    font-size: 1.6rem;
+  }
+
+  .trainer-card img {
+    height: 200px;
+  }
+}
